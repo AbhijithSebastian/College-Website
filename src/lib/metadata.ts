@@ -194,6 +194,42 @@ export const PAGE_OG_IMAGES: Record<
     height: 683,
     alt: "SJCET Palai campus buses",
   },
+  "/nba-2": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2020/06/SJCET-Infosys.jpg",
+    width: 400,
+    height: 334,
+    alt: "SJCET Palai NBA accreditation recruiters",
+  },
+  "/kirf": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2017/12/PHOTO-1802-X-1128.jpg",
+    width: 1802,
+    height: 1128,
+    alt: "SJCET Palai campus",
+  },
+  "/iso": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2017/12/Sjc113-1.jpg",
+    width: 1920,
+    height: 883,
+    alt: "SJCET Palai campus",
+  },
+  "/medicare-sjcet": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2021/02/Medicare-min.jpg",
+    width: 4317,
+    height: 2698,
+    alt: "Medicare hospital exterior",
+  },
+  "/bank-atm-and-postal-services": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2017/12/Sjc113-1.jpg",
+    width: 1920,
+    height: 883,
+    alt: "SJCET Palai campus",
+  },
+  "/sjcet-palai-location": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2017/12/PHOTO-1802-X-1128.jpg",
+    width: 1802,
+    height: 1128,
+    alt: "SJCET Palai campus",
+  },
 };
 
 type PageMetadataInput = {
