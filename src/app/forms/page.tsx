@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 
-export const metadata = { title: "Examination Forms" };
+export const metadata = {
+  title: "Examination Forms",
+  description:
+    "Downloadable examination and claim forms from the SJCET Palai Controller of Examinations.",
+};
 
 export default function ExamFormsPage() {
   return (

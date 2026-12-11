@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 
-export const metadata = { title: "Series Exam Schedules" };
+export const metadata = {
+  title: "Series Exam Schedules",
+  description:
+    "First and second internal exam and retest schedules for B.Tech, M.Tech, MBA, MCA and Integrated MCA at SJCET Palai.",
+};
 
 export default function SeriesExamPage() {
   return (

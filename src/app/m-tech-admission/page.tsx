@@ -3,7 +3,11 @@ import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = { title: "M.Tech Admissions" };
+export const metadata = {
+  title: "M.Tech Admissions",
+  description:
+    "M.Tech admission at SJCET Palai: structural, VLSI, computer science and manufacturing specialisations, fees and stipend.",
+};
 
 export default function MtechAdmissionPage() {
   return (

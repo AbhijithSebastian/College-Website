@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { ACADEMIC_CALENDARS_AUTONOMOUS } from "@/data/academics-exams";
 
-export const metadata = { title: "Academic Calendar — Autonomous" };
+export const metadata = {
+  title: "Academic Calendar — Autonomous",
+  description:
+    "Autonomous semester schedules, instructional days and academic timelines for SJCET Palai.",
+};
 
 export default function AcademicCalendarAutonomousPage() {
   return (

@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 
-export const metadata = { title: "Exam Notifications" };
+export const metadata = {
+  title: "Exam Notifications",
+  description:
+    "SJCET Palai examination notifications: registration notices, laboratory exams, valuation schedules and updates.",
+};
 
 export default function ExamsNotificationsPage() {
   return (

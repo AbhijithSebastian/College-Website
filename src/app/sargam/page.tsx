@@ -2,7 +2,11 @@ import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = { title: "Sargam — Annual Cultural Fest" };
+export const metadata = {
+  title: "Sargam — Annual Cultural Fest",
+  description:
+    "Sargam, the annual cultural festival of SJCET Palai: dance, music, theatre, fashion and literary events.",
+};
 
 const SARGAM_INCHARGE = [
   { name: "Mr. Babu Sankar", email: "sankermouna@gmail.com", phone: "+91 9544397793" },

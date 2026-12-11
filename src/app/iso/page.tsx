@@ -5,6 +5,8 @@ import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
 export const metadata = {
+  description:
+    "ISO certification at SJCET Palai: quality and environmental management systems, with audit and renewal reports.",
   title: "ISO Certifications",
 };
 

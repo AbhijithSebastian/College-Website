@@ -5,6 +5,8 @@ import { SingleDocButton } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
 export const metadata = {
+  description:
+    "NAAC accreditation of SJCET Palai with Grade A: certificate, self-study report and criteria documents.",
   title: "NAAC Accreditation",
 };
 

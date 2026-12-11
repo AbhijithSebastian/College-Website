@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { SingleDocButton } from "@/components/DocCardsGrid";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = { title: "MCA Admissions 2026–2027" };
+export const metadata = {
+  title: "MCA Admissions 2026–2027",
+  description:
+    "MCA admission at SJCET Palai: two-year NBA accredited MCA and five-year Integrated MCA, with eligibility and fees.",
+};
 
 export default function McaAdmissionPage() {
   return (

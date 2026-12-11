@@ -6,7 +6,11 @@ import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { ALUMNI_DATA } from "@/data/campus-amenities";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = { title: "SJCETPAAN — Alumni Association" };
+export const metadata = {
+  title: "SJCETPAAN — Alumni Association",
+  description:
+    "SJCETPAAN, the SJCET Palai alumni association: chapters, mentorship, invited talks and endowment scholarships.",
+};
 
 export default function AlumniPage() {
   return (

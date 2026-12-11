@@ -2,7 +2,11 @@ import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = { title: "Banking, ATM & Postal Services" };
+export const metadata = {
+  title: "Banking, ATM & Postal Services",
+  description:
+    "South Indian Bank branch, SBI ATM and India Post service on the SJCET Palai campus.",
+};
 
 export default function BankAtmPostalPage() {
   return (

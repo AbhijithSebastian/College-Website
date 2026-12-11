@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 
-export const metadata = { title: "Examination Results" };
+export const metadata = {
+  title: "Examination Results",
+  description:
+    "SJCET Palai examination results: regular, supplementary, Honours, Minor, revaluation and retest notifications.",
+};
 
 export default function ResultsPage() {
   return (

@@ -5,7 +5,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { SingleDocButton } from "@/components/DocCardsGrid";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = { title: "B.Tech Admissions 2026" };
+export const metadata = {
+  title: "B.Tech Admissions 2026",
+  description:
+    "B.Tech admission 2026 at SJCET Palai: nine NBA accredited programmes, eligibility, fees and how to apply.",
+};
 
 export default function BtechAdmissionPage() {
   return (

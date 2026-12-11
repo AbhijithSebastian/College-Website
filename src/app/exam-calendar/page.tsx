@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 
-export const metadata = { title: "Exam Calendar" };
+export const metadata = {
+  title: "Exam Calendar",
+  description:
+    "Semester-wise autonomous examination calendars and slot schedules at SJCET Palai.",
+};
 
 export default function ExamCalendarPage() {
   return (

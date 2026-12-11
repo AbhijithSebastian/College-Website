@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { BUS_ROUTES } from "@/data/campus-amenities";
 import { Bus, Phone } from "lucide-react";
 
-export const metadata = { title: "Transportation Facilities" };
+export const metadata = {
+  title: "Transportation Facilities",
+  description:
+    "27 SJCET Palai buses on routes across Kottayam, Idukki, Ernakulam and Pathanamthitta, with the faculty contact.",
+};
 
 export default function TransportationPage() {
   return (

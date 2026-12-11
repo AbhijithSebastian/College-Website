@@ -6,6 +6,8 @@ import { ADMISSIONS_DATA } from "@/data/institutional";
 import { CheckCircle2, ChevronRight, Phone } from "lucide-react";
 
 export const metadata = {
+  description:
+    "B.Tech, M.Tech, MBA, MCA and Ph.D. admission routes at SJCET Palai, with seat intake, fees and scholarships.",
   title: "Admission Overview",
 };
 

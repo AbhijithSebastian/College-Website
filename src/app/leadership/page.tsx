@@ -4,6 +4,8 @@ import { PageHeader } from "@/components/PageHeader";
 import { LEADERSHIP_PROFILES } from "@/data/institutional";
 
 export const metadata = {
+  description:
+    "Principal, Vice-Principal, Bursar and other leaders of SJCET Palai, with their profiles.",
   title: "Leadership",
 };
 

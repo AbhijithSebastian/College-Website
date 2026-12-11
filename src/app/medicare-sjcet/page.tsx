@@ -2,7 +2,11 @@ import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = { title: "Medicare" };
+export const metadata = {
+  title: "Medicare",
+  description:
+    "Medical care on the SJCET Palai campus: permanent nursing staff, weekly doctor visits and a tie-up with Mar Sleeva Medicity.",
+};
 
 export default function MedicarePage() {
   return (

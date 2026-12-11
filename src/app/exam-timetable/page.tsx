@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 
-export const metadata = { title: "End Semester Exam Timetable" };
+export const metadata = {
+  title: "End Semester Exam Timetable",
+  description:
+    "End Semester regular, supplementary, Honours, Minor and Ph.D. coursework timetables at SJCET Palai.",
+};
 
 export default function ExamTimetablePage() {
   return (

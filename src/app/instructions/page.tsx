@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 
-export const metadata = { title: "Examination Instructions" };
+export const metadata = {
+  title: "Examination Instructions",
+  description:
+    "Examination rules for candidates, scribe use, grace marks claims and conduct at SJCET Palai.",
+};
 
 export default function InstructionsPage() {
   return (

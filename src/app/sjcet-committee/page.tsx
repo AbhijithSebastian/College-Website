@@ -4,6 +4,8 @@ import { PageHeader } from "@/components/PageHeader";
 import { QA_DATA } from "@/data/academics-exams";
 
 export const metadata = {
+  description:
+    "Statutory and campus committees at SJCET Palai for academic rigour, student safety and anti-ragging compliance.",
   title: "Institutional Committees",
 };
 

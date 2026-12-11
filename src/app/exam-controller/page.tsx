@@ -5,7 +5,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 import { Mail, ChevronRight } from "lucide-react";
 
-export const metadata = { title: "Controller of Examinations" };
+export const metadata = {
+  title: "Controller of Examinations",
+  description:
+    "Controller of Examinations at SJCET Palai: examination schedules, valuation, results and certificate verification.",
+};
 
 export default function ExamControllerPage() {
   return (

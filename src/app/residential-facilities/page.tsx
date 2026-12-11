@@ -3,7 +3,11 @@ import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { RESIDENTIAL_DATA } from "@/data/campus-amenities";
 
-export const metadata = { title: "Residential Facilities (Hostels)" };
+export const metadata = {
+  title: "Residential Facilities (Hostels)",
+  description:
+    "Four SJCET Palai hostels for over 1,400 students: central kitchen, Wi-Fi, power backup, study halls and gyms.",
+};
 
 export default function ResidentialFacilitiesPage() {
   return (

@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { SingleDocButton } from "@/components/DocCardsGrid";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = { title: "MBA Admissions 2026–2028" };
+export const metadata = {
+  title: "MBA Admissions 2026–2028",
+  description:
+    "MBA admission 2026-2028 at SJCET Palai: 60 seats, four specialisations, eligibility, fees and helpline.",
+};
 
 export default function MbaAdmissionPage() {
   return (

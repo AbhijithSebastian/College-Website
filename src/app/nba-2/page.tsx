@@ -5,6 +5,8 @@ import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
 export const metadata = {
+  description:
+    "NBA accreditation certificates for the B.Tech programmes in CE, CSE, ECE, EEE and ME, and for MCA at SJCET Palai.",
   title: "NBA Accreditation",
 };
 

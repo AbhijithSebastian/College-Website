@@ -7,6 +7,8 @@ import { VISION_MISSION } from "@/data/homepage";
 import { ChevronRight } from "lucide-react";
 
 export const metadata = {
+  description:
+    "About SJCET Palai: history since 2002, autonomous status, accreditation, campus and facilities.",
   title: "SJCET Overview",
 };
 

@@ -5,6 +5,8 @@ import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
 export const metadata = {
+  description:
+    "Core institutional policies, staff guidelines and the strategic plan of SJCET Palai, as PDF downloads.",
   title: "Policy Documents",
 };
 

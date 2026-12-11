@@ -4,7 +4,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { LIBRARY_DATA } from "@/data/campus-amenities";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 
-export const metadata = { title: "Library & Information Division" };
+export const metadata = {
+  title: "Library & Information Division",
+  description:
+    "Central library at SJCET Palai: 65,000+ volumes, KOHA OPAC, DELNET, NDLI, NPTEL and a 250-seat reading room.",
+};
 
 export default function LibraryPage() {
   return (

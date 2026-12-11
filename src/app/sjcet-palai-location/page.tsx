@@ -5,6 +5,8 @@ import { LOCATION_DATA } from "@/data/campus-amenities";
 import { SITE_BRAND } from "@/data/navigation";
 
 export const metadata = {
+  description:
+    "How to reach SJCET Palai at Choondacherry, Kottayam, with the campus layout map.",
   title: "Location & Campus Layout",
 };
 

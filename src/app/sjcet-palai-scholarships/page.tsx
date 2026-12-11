@@ -5,6 +5,8 @@ import { PageHeader } from "@/components/PageHeader";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
 export const metadata = {
+  description:
+    "Merit, KEAM rank, GATE, Diocesan and government scholarships at SJCET Palai, with the fee structure for each programme.",
   title: "Scholarships & Fee Structure",
 };
 

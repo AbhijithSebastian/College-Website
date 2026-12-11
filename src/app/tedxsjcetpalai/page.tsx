@@ -3,7 +3,11 @@ import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = { title: "TEDxSJCETPalai" };
+export const metadata = {
+  title: "TEDxSJCETPalai",
+  description:
+    "TEDxSJCETPalai, the independently organised TEDx event at St. Joseph's College of Engineering and Technology, Palai.",
+};
 
 const EDITIONS = [
   {

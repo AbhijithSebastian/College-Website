@@ -7,6 +7,8 @@ import { QA_DATA } from "@/data/academics-exams";
 import { ChevronRight } from "lucide-react";
 
 export const metadata = {
+  description:
+    "Internal Quality Assurance Cell at SJCET Palai: quality initiatives, AQAR reports and meeting records.",
   title: "IQAC — Internal Quality Assurance Cell",
 };
 
