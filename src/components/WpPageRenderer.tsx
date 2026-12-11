@@ -143,7 +143,8 @@ export function WpPageRenderer({ item }: { item: WpPageData }) {
         )}
 
         {/* Sanitized Page Content in Apple Typography */}
-        {item.cleanHtml ? (          <article
+        {item.cleanHtml ? (
+          <article
             className="wp-apple-prose text-[16px] leading-[1.65] text-[#1d1d1f]/85 space-y-4
               [&_h1]:text-[28px] [&_h1]:font-semibold [&_h1]:text-[#1d1d1f] [&_h1]:mt-8 [&_h1]:mb-3
               [&_h2]:text-[23px] [&_h2]:font-semibold [&_h2]:text-[#1d1d1f] [&_h2]:mt-8 [&_h2]:mb-3
