@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "TEDxSJCETPalai",
-  description:
-    "TEDxSJCETPalai, the independently organised TEDx event at St. Joseph's College of Engineering and Technology, Palai.",
-};
+  description: "TEDxSJCETPalai, the independently organised TEDx event at St. Joseph's College of Engineering and Technology, Palai.",
+  path: "/tedxsjcetpalai",
+});
 
 const EDITIONS = [
   {

@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import Link from "next/link";
 import { SiteShell } from "@/components/SiteShell";
@@ -6,11 +7,11 @@ import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { ALUMNI_DATA } from "@/data/campus-amenities";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "SJCETPAAN — Alumni Association",
-  description:
-    "SJCETPAAN, the SJCET Palai alumni association: chapters, mentorship, invited talks and endowment scholarships.",
-};
+  description: "SJCETPAAN, the SJCET Palai alumni association: chapters, mentorship, invited talks and endowment scholarships.",
+  path: "/sjcet-palai-alumni-association-sjcetpaan",
+});
 
 export default function AlumniPage() {
   return (

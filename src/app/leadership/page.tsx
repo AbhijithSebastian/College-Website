@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { LEADERSHIP_PROFILES } from "@/data/institutional";
 
-export const metadata = {
-  description:
-    "Principal, Vice-Principal, Bursar and other leaders of SJCET Palai, with their profiles.",
+export const metadata = pageMetadata({
   title: "Leadership",
-};
+  description: "Principal, Vice-Principal, Bursar and other leaders of SJCET Palai, with their profiles.",
+  path: "/leadership",
+});
 
 export default function LeadershipPage() {
   return (

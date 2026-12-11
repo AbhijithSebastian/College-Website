@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import Link from "next/link";
 import { SiteShell } from "@/components/SiteShell";
@@ -6,11 +7,11 @@ import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 import { ChevronRight } from "lucide-react";
 
-export const metadata = {
-  description:
-    "Internal Quality Assurance Cell at SJCET Palai: quality initiatives, AQAR reports and meeting records.",
+export const metadata = pageMetadata({
   title: "IQAC — Internal Quality Assurance Cell",
-};
+  description: "Internal Quality Assurance Cell at SJCET Palai: quality initiatives, AQAR reports and meeting records.",
+  path: "/iqac",
+});
 
 export default function IqacPage() {
   return (

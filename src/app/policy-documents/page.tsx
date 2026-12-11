@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
-export const metadata = {
-  description:
-    "Core institutional policies, staff guidelines and the strategic plan of SJCET Palai, as PDF downloads.",
+export const metadata = pageMetadata({
   title: "Policy Documents",
-};
+  description: "Core institutional policies, staff guidelines and the strategic plan of SJCET Palai, as PDF downloads.",
+  path: "/policy-documents",
+});
 
 export default function PolicyDocumentsPage() {
   return (

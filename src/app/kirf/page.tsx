@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
-export const metadata = {
-  description:
-    "Kerala Institutional Ranking Framework submissions and assessment data from SJCET Palai.",
+export const metadata = pageMetadata({
   title: "KIRF — Kerala Institutional Ranking Framework",
-};
+  description: "Kerala Institutional Ranking Framework submissions and assessment data from SJCET Palai.",
+  path: "/kirf",
+});
 
 export default function KirfPage() {
   return (

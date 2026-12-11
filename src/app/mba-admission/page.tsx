@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { SingleDocButton } from "@/components/DocCardsGrid";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "MBA Admissions 2026–2028",
-  description:
-    "MBA admission 2026-2028 at SJCET Palai: 60 seats, four specialisations, eligibility, fees and helpline.",
-};
+  description: "MBA admission 2026-2028 at SJCET Palai: 60 seats, four specialisations, eligibility, fees and helpline.",
+  path: "/mba-admission",
+});
 
 export default function MbaAdmissionPage() {
   return (

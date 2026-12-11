@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { ACADEMIC_CALENDARS_AUTONOMOUS } from "@/data/academics-exams";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Academic Calendar — Autonomous",
-  description:
-    "Autonomous semester schedules, instructional days and academic timelines for SJCET Palai.",
-};
+  description: "Autonomous semester schedules, instructional days and academic timelines for SJCET Palai.",
+  path: "/academic-calendar-autonomous",
+});
 
 export default function AcademicCalendarAutonomousPage() {
   return (

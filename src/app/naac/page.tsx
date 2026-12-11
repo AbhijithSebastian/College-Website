@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { SingleDocButton } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
-export const metadata = {
-  description:
-    "NAAC accreditation of SJCET Palai with Grade A: certificate, self-study report and criteria documents.",
+export const metadata = pageMetadata({
   title: "NAAC Accreditation",
-};
+  description: "NAAC accreditation of SJCET Palai with Grade A: certificate, self-study report and criteria documents.",
+  path: "/naac",
+});
 
 export default function NaacPage() {
   return (

@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Software Development Center",
-  description:
-    "The SJCET Palai Software Development Center builds software for the college and for external clients. Started in 2016 as part of the Make in SJCET movement.",
-};
+  description: "The SJCET Palai Software Development Center builds software for the college and for external clients. Started in 2016 as part of the Make in SJCET movement.",
+  path: "/sdc",
+});
 
 const PROJECTS = [
   "Diocese Parish Management Software (Edayan)",

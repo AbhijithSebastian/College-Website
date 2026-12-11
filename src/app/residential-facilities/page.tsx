@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { RESIDENTIAL_DATA } from "@/data/campus-amenities";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Residential Facilities (Hostels)",
-  description:
-    "Four SJCET Palai hostels for over 1,400 students: central kitchen, Wi-Fi, power backup, study halls and gyms.",
-};
+  description: "Four SJCET Palai hostels for over 1,400 students: central kitchen, Wi-Fi, power backup, study halls and gyms.",
+  path: "/residential-facilities",
+});
 
 export default function ResidentialFacilitiesPage() {
   return (

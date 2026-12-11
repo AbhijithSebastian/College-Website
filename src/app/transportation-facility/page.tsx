@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { BUS_ROUTES } from "@/data/campus-amenities";
 import { Bus, Phone } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Transportation Facilities",
-  description:
-    "27 SJCET Palai buses on routes across Kottayam, Idukki, Ernakulam and Pathanamthitta, with the faculty contact.",
-};
+  description: "27 SJCET Palai buses on routes across Kottayam, Idukki, Ernakulam and Pathanamthitta, with the faculty contact.",
+  path: "/transportation-facility",
+});
 
 export default function TransportationPage() {
   return (

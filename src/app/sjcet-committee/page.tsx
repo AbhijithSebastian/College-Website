@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { QA_DATA } from "@/data/academics-exams";
 
-export const metadata = {
-  description:
-    "Statutory and campus committees at SJCET Palai for academic rigour, student safety and anti-ragging compliance.",
+export const metadata = pageMetadata({
   title: "Institutional Committees",
-};
+  description: "Statutory and campus committees at SJCET Palai for academic rigour, student safety and anti-ragging compliance.",
+  path: "/sjcet-committee",
+});
 
 export default function CommitteesPage() {
   return (

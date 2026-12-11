@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { LIBRARY_DATA } from "@/data/campus-amenities";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Library & Information Division",
-  description:
-    "Central library at SJCET Palai: 65,000+ volumes, KOHA OPAC, DELNET, NDLI, NPTEL and a 250-seat reading room.",
-};
+  description: "Central library at SJCET Palai: 65,000+ volumes, KOHA OPAC, DELNET, NDLI, NPTEL and a 250-seat reading room.",
+  path: "/library-and-information-division",
+});
 
 export default function LibraryPage() {
   return (

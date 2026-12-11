@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "M.Tech Admissions",
-  description:
-    "M.Tech admission at SJCET Palai: structural, VLSI, computer science and manufacturing specialisations, fees and stipend.",
-};
+  description: "M.Tech admission at SJCET Palai: structural, VLSI, computer science and manufacturing specialisations, fees and stipend.",
+  path: "/m-tech-admission",
+});
 
 export default function MtechAdmissionPage() {
   return (

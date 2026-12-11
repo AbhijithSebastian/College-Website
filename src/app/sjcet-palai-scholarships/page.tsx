@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import Link from "next/link";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = {
-  description:
-    "Merit, KEAM rank, GATE, Diocesan and government scholarships at SJCET Palai, with the fee structure for each programme.",
+export const metadata = pageMetadata({
   title: "Scholarships & Fee Structure",
-};
+  description: "Merit, KEAM rank, GATE, Diocesan and government scholarships at SJCET Palai, with the fee structure for each programme.",
+  path: "/sjcet-palai-scholarships",
+});
 
 export default function ScholarshipsPage() {
   return (

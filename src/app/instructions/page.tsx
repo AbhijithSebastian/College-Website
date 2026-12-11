@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { EXAM_CELL_DATA } from "@/data/academics-exams";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Examination Instructions",
-  description:
-    "Examination rules for candidates, scribe use, grace marks claims and conduct at SJCET Palai.",
-};
+  description: "Examination rules for candidates, scribe use, grace marks claims and conduct at SJCET Palai.",
+  path: "/instructions",
+});
 
 export default function InstructionsPage() {
   return (

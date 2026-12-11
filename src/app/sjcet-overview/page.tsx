@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import Link from "next/link";
 import { SiteShell } from "@/components/SiteShell";
@@ -6,11 +7,11 @@ import { OVERVIEW_DATA } from "@/data/institutional";
 import { VISION_MISSION } from "@/data/homepage";
 import { ChevronRight } from "lucide-react";
 
-export const metadata = {
-  description:
-    "About SJCET Palai: history since 2002, autonomous status, accreditation, campus and facilities.",
+export const metadata = pageMetadata({
   title: "SJCET Overview",
-};
+  description: "About SJCET Palai: history since 2002, autonomous status, accreditation, campus and facilities.",
+  path: "/sjcet-overview",
+});
 
 export default function OverviewPage() {
   return (

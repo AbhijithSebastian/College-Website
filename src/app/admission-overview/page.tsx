@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import Link from "next/link";
 import { SiteShell } from "@/components/SiteShell";
@@ -5,11 +6,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 import { CheckCircle2, ChevronRight, Phone } from "lucide-react";
 
-export const metadata = {
-  description:
-    "B.Tech, M.Tech, MBA, MCA and Ph.D. admission routes at SJCET Palai, with seat intake, fees and scholarships.",
+export const metadata = pageMetadata({
   title: "Admission Overview",
-};
+  description: "B.Tech, M.Tech, MBA, MCA and Ph.D. admission routes at SJCET Palai, with seat intake, fees and scholarships.",
+  path: "/admission-overview",
+});
 
 export default function AdmissionOverviewPage() {
   return (

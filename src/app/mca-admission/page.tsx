@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { SingleDocButton } from "@/components/DocCardsGrid";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "MCA Admissions 2026–2027",
-  description:
-    "MCA admission at SJCET Palai: two-year NBA accredited MCA and five-year Integrated MCA, with eligibility and fees.",
-};
+  description: "MCA admission at SJCET Palai: two-year NBA accredited MCA and five-year Integrated MCA, with eligibility and fees.",
+  path: "/mca-admission",
+});
 
 export default function McaAdmissionPage() {
   return (

@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import Link from "next/link";
 import { SiteShell } from "@/components/SiteShell";
@@ -5,11 +6,11 @@ import { PageHeader } from "@/components/PageHeader";
 import { SingleDocButton } from "@/components/DocCardsGrid";
 import { ADMISSIONS_DATA } from "@/data/institutional";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "B.Tech Admissions 2026",
-  description:
-    "B.Tech admission 2026 at SJCET Palai: nine NBA accredited programmes, eligibility, fees and how to apply.",
-};
+  description: "B.Tech admission 2026 at SJCET Palai: nine NBA accredited programmes, eligibility, fees and how to apply.",
+  path: "/b-tech-admission",
+});
 
 export default function BtechAdmissionPage() {
   return (

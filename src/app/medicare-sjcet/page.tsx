@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Medicare",
-  description:
-    "Medical care on the SJCET Palai campus: permanent nursing staff, weekly doctor visits and a tie-up with Mar Sleeva Medicity.",
-};
+  description: "Medical care on the SJCET Palai campus: permanent nursing staff, weekly doctor visits and a tie-up with Mar Sleeva Medicity.",
+  path: "/medicare-sjcet",
+});
 
 export default function MedicarePage() {
   return (

@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
-export const metadata = {
-  description:
-    "NBA accreditation certificates for the B.Tech programmes in CE, CSE, ECE, EEE and ME, and for MCA at SJCET Palai.",
+export const metadata = pageMetadata({
   title: "NBA Accreditation",
-};
+  description: "NBA accreditation certificates for the B.Tech programmes in CE, CSE, ECE, EEE and ME, and for MCA at SJCET Palai.",
+  path: "/nba-2",
+});
 
 export default function NbaPage() {
   return (

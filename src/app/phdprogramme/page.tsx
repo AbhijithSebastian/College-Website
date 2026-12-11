@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import Link from "next/link";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Ph.D. Programme",
-  description:
-    "Ph.D. research programmes at SJCET Palai under APJ Abdul Kalam Technological University: categories of admission, eligibility and approved guides.",
-};
+  description: "Ph.D. research programmes at SJCET Palai under APJ Abdul Kalam Technological University: categories of admission, eligibility and approved guides.",
+  path: "/phdprogramme",
+});
 
 const CATEGORIES = [
   {

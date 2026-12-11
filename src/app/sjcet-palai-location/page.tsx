@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { LOCATION_DATA } from "@/data/campus-amenities";
 import { SITE_BRAND } from "@/data/navigation";
 
-export const metadata = {
-  description:
-    "How to reach SJCET Palai at Choondacherry, Kottayam, with the campus layout map.",
+export const metadata = pageMetadata({
   title: "Location & Campus Layout",
-};
+  description: "How to reach SJCET Palai at Choondacherry, Kottayam, with the campus layout map.",
+  path: "/sjcet-palai-location",
+});
 
 export default function LocationPage() {
   return (

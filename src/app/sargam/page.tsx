@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Sargam — Annual Cultural Fest",
-  description:
-    "Sargam, the annual cultural festival of SJCET Palai: dance, music, theatre, fashion and literary events.",
-};
+  description: "Sargam, the annual cultural festival of SJCET Palai: dance, music, theatre, fashion and literary events.",
+  path: "/sargam",
+});
 
 const SARGAM_INCHARGE = [
   { name: "Mr. Babu Sankar", email: "sankermouna@gmail.com", phone: "+91 9544397793" },

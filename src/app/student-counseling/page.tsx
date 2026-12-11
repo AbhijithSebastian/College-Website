@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Student Counseling",
-  description:
-    "Confidential counselling and mentoring for SJCET Palai students, with licensed professionals and hospital support.",
-};
+  description: "Confidential counselling and mentoring for SJCET Palai students, with licensed professionals and hospital support.",
+  path: "/student-counseling",
+});
 
 export default function StudentCounselingPage() {
   return (

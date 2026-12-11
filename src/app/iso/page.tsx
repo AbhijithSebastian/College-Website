@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 import { DocCardsGrid } from "@/components/DocCardsGrid";
 import { QA_DATA } from "@/data/academics-exams";
 
-export const metadata = {
-  description:
-    "ISO certification at SJCET Palai: quality and environmental management systems, with audit and renewal reports.",
+export const metadata = pageMetadata({
   title: "ISO Certifications",
-};
+  description: "ISO certification at SJCET Palai: quality and environmental management systems, with audit and renewal reports.",
+  path: "/iso",
+});
 
 export default function IsoPage() {
   return (

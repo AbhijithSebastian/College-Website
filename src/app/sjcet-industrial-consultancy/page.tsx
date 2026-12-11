@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/metadata";
 import React from "react";
 import { SiteShell } from "@/components/SiteShell";
 import { PageHeader } from "@/components/PageHeader";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Industrial Consultancy",
-  description:
-    "St. Joseph's Centre for Industrial Consultancy at SJCET Palai offers testing, design and engineering consultancy services to industry and the public.",
-};
+  description: "St. Joseph's Centre for Industrial Consultancy at SJCET Palai offers testing, design and engineering consultancy services to industry and the public.",
+  path: "/sjcet-industrial-consultancy",
+});
 
 const DEPARTMENTS = [
   {
