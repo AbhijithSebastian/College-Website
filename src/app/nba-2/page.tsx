@@ -1,0 +1,26 @@
+import React from "react";
+import { SiteShell } from "@/components/SiteShell";
+import { PageHeader } from "@/components/PageHeader";
+import { DocCardsGrid } from "@/components/DocCardsGrid";
+import { QA_DATA } from "@/data/academics-exams";
+
+export const metadata = {
+  title: "NBA Accreditation",
+};
+
+export default function NbaPage() {
+  return (
+    <SiteShell>
+      <PageHeader
+        eyebrow="Quality Assurance"
+        title="National Board of Accreditation (NBA)"
+        subtitle="Accreditation certificates across SJCET Palai's B.Tech (CE, CSE, ECE, EEE, ME) and MCA programmes."
+        breadcrumbs={[{ label: "Quality Assurance", href: "/iqac" }, { label: "NBA" }]}
+      />
+      <section className="max-w-[1024px] mx-auto px-5 sm:px-6 py-12">
+        <DocCardsGrid docs={QA_DATA.nba} />
+      </section>
+    </SiteShell>
+  );
+}
+
