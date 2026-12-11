@@ -284,6 +284,28 @@ function cleanWpHtml(rawHtml: string): {
     .replace(/\sstyle=(["'])[\s\S]*?\1/gi, "")
     .replace(/\sclass=(["'])[\s\S]*?\1/gi, "");
 
+  // Give every image an alt attribute; some WordPress articles ship <img> with no alt or an empty one
+  html = html.replace(/<img\b[^>]*>/gi, (tag) => {
+    const altMatch = tag.match(/\balt=(["'])([\s\S]*?)\1/i);
+    if (altMatch && altMatch[2].trim()) return tag;
+    const srcMatch = tag.match(/\bsrc=["']([^"']+)["']/i);
+    let fallback = "SJCET Palai";
+    if (srcMatch) {
+      const fileName = decodeURIComponent(srcMatch[1].split("/").pop() || "")
+        .replace(/\.[a-z0-9]+$/i, "")
+        .replace(/-\d{2,5}x\d{2,5}$/i, "")
+        .replace(/[-_]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      if (fileName.length > 2) fallback = `SJCET Palai — ${fileName}`;
+    }
+    const safeAlt = fallback.replace(/"/g, "&quot;");
+    if (altMatch) {
+      return tag.replace(/\balt=(["'])[\s\S]*?\1/i, `alt="${safeAlt}"`);
+    }
+    return tag.replace(/\s*\/?>$/, (end) => ` alt="${safeAlt}"${end}`);
+  });
+
   // Rewrite internal sjcetpalai.ac.in page links (non-wp-content) to local routes
   html = html.replace(
     /href=["']https?:\/\/sjcetpalai\.ac\.in\/(?!wp-content\/)([^"']*?)["']/gi,
