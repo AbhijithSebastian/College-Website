@@ -195,10 +195,10 @@ export const PAGE_OG_IMAGES: Record<
     alt: "SJCET Palai campus buses",
   },
   "/nba-2": {
-    url: "https://sjcetpalai.ac.in/wp-content/uploads/2020/06/SJCET-Infosys.jpg",
-    width: 400,
-    height: 334,
-    alt: "SJCET Palai NBA accreditation recruiters",
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2019/03/NBA-Final.jpg",
+    width: 960,
+    height: 600,
+    alt: "SJCET Palai NBA accreditation",
   },
   "/kirf": {
     url: "https://sjcetpalai.ac.in/wp-content/uploads/2017/12/PHOTO-1802-X-1128.jpg",
