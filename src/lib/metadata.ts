@@ -122,6 +122,78 @@ export const PAGE_OG_IMAGES: Record<
     height: 960,
     alt: "SJCET research lab",
   },
+  "/sjcet-palai-placement": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2026/03/Placement-2026.4.jpeg",
+    width: 1600,
+    height: 900,
+    alt: "SJCET Palai students placed at Skyline Builders",
+  },
+  "/research": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2025/09/Research-Lab-I.jpg",
+    width: 1280,
+    height: 960,
+    alt: "SJCET research lab",
+  },
+  "/naac": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2023/06/DSC00526_1.jpg",
+    width: 6000,
+    height: 4000,
+    alt: "SJCET Palai main building",
+  },
+  "/iqac": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2025/09/Ministers-Excellence-Award-2025-.jpg",
+    width: 2560,
+    height: 1920,
+    alt: "SJCET Palai team at the Excellence Award 2025",
+  },
+  "/nirf": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2023/06/DSC07684.jpg",
+    width: 6000,
+    height: 3376,
+    alt: "SJCET Palai campus from above",
+  },
+  "/sargam": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2025/02/20230419113109_IMG_5651-min-scaled.jpg",
+    width: 2560,
+    height: 1707,
+    alt: "Students dance at the Sargam cultural festival",
+  },
+  "/tedxsjcetpalai": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2018/04/TEDxSJCETPalai-Team.jpg",
+    width: 2048,
+    height: 1033,
+    alt: "TEDxSJCETPalai team",
+  },
+  "/sports": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2024/04/Basketball-boys.jpg",
+    width: 1431,
+    height: 771,
+    alt: "SJCET Palai basketball team on the court",
+  },
+  "/campus-events": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2026/12/Merit-Day.JPG.jpeg",
+    width: 1316,
+    height: 877,
+    alt: "SJCET Palai Merit Day 2026",
+  },
+  "/residential-facilities": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2022/10/stalphonsahostelnew.jpg",
+    width: 1600,
+    height: 798,
+    alt: "St. Alphonsa hostel at SJCET Palai",
+  },
+  "/library-and-information-division": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2018/01/SJCET-Library2.jpg",
+    width: 4787,
+    height: 2992,
+    alt: "Reading room of the SJCET central library",
+  },
+  "/transportation-facility": {
+    url: "https://sjcetpalai.ac.in/wp-content/uploads/2018/04/Bus1.jpg",
+    width: 1024,
+    height: 683,
+    alt: "SJCET Palai campus buses",
+  },
 };
 
 type PageMetadataInput = {
