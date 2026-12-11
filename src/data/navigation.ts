@@ -456,17 +456,17 @@ export const TOP_NAV_CATEGORIES: TopNavCategory[] = [
           { label: "Programme Exit Survey", href: "/programme-exit-survey" },
           {
             label: "Blank Feedback Forms (PDF)",
-            href: "https://sjcetpalai.ac.in/wp-content/uploads/2023/10/dvv/C1/BlankForm_Indextoweb.pdf",
+            href: "https://web.sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/22SampFrm_Infra_Sign.pdf",
             isPdf: true,
           },
           {
             label: "Filled-in Feedback Forms (PDF)",
-            href: "https://sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/FilledInForm_indextoweb.pdf",
+            href: "https://web.sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/FilledInForm_indextoweb.pdf",
             isPdf: true,
           },
           {
             label: "Feedback Action Taken Report (PDF)",
-            href: "https://sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/actiontaken_Indextoweb.pdf",
+            href: "https://web.sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/actiontaken_Indextoweb.pdf",
             isPdf: true,
           },
           { label: "SJCETPAAN Alumni Association", href: "/sjcet-palai-alumni-association-sjcetpaan" },
@@ -904,17 +904,17 @@ export const MAIN_NAV_CATEGORIES: TopNavCategory[] = [
         items: [
           {
             label: "Blank Feedback Forms (PDF)",
-            href: "https://sjcetpalai.ac.in/wp-content/uploads/2023/10/dvv/C1/BlankForm_Indextoweb.pdf",
+            href: "https://web.sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/22SampFrm_Infra_Sign.pdf",
             isPdf: true,
           },
           {
             label: "Filled-in Feedback Forms (PDF)",
-            href: "https://sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/FilledInForm_indextoweb.pdf",
+            href: "https://web.sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/FilledInForm_indextoweb.pdf",
             isPdf: true,
           },
           {
             label: "Feedback Action Taken Report (PDF)",
-            href: "https://sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/actiontaken_Indextoweb.pdf",
+            href: "https://web.sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/actiontaken_Indextoweb.pdf",
             isPdf: true,
           },
         ],
