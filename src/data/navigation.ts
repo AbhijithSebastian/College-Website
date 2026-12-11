@@ -455,7 +455,7 @@ export const TOP_NAV_CATEGORIES: TopNavCategory[] = [
         items: [
           { label: "Programme Exit Survey", href: "/programme-exit-survey" },
           {
-            label: "Blank Feedback Forms (PDF)",
+            label: "Sample Feedback Form — Infrastructure (PDF)",
             href: "https://web.sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/22SampFrm_Infra_Sign.pdf",
             isPdf: true,
           },
@@ -903,7 +903,7 @@ export const MAIN_NAV_CATEGORIES: TopNavCategory[] = [
         heading: "Reports & Actions",
         items: [
           {
-            label: "Blank Feedback Forms (PDF)",
+            label: "Sample Feedback Form — Infrastructure (PDF)",
             href: "https://web.sjcetpalai.ac.in/wp-content/uploads/2023/06/C1/1.4/1.4.1/22SampFrm_Infra_Sign.pdf",
             isPdf: true,
           },
