@@ -17,7 +17,14 @@ export default function BankAtmPostalPage() {
         title="Banking, ATM & Postal Services"
         subtitle="Full-service South Indian Bank branch, SBI ATM at St. Joseph's Block, and India Post dispatch right inside the campus."
         breadcrumbs={[{ label: "Amenities" }, { label: "Banking & Postal" }]}
-      />
+      >
+        <p className="text-[15px] sm:text-[16px] leading-[1.5] text-black/70 max-w-3xl">
+          Students can open an account, withdraw cash and send post without
+          leaving the campus: South Indian Bank runs a branch here, an SBI ATM
+          works round the clock at St. Joseph&apos;s Block, and India Post serves
+          PIN 686579.
+        </p>
+      </PageHeader>
       <section className="max-w-[1024px] mx-auto px-5 sm:px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-4">
         <div className="rounded-2xl bg-[#f5f5f7] border border-black/[0.06] p-6 md:col-span-2">
           <p className="text-[11px] font-semibold uppercase tracking-wider text-[#0066cc]">

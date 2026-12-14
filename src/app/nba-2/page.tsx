@@ -19,7 +19,15 @@ export default function NbaPage() {
         title="National Board of Accreditation (NBA)"
         subtitle="Accreditation certificates across SJCET Palai's B.Tech (CE, CSE, ECE, EEE, ME) and MCA programmes."
         breadcrumbs={[{ label: "Quality Assurance", href: "/iqac" }, { label: "NBA" }]}
-      />
+      >
+        <p className="text-[15px] sm:text-[16px] leading-[1.5] text-black/70 max-w-3xl">
+          NBA accreditation covers six SJCET Palai programmes — B.Tech in Civil,
+          Computer Science, Electronics and Communication, Electrical and
+          Electronics, and Mechanical Engineering, plus MCA. Start with the
+          certificate for your programme; the audit and self-assessment reports
+          follow below.
+        </p>
+      </PageHeader>
       <section className="max-w-[1024px] mx-auto px-5 sm:px-6 py-12">
         <DocCardsGrid docs={QA_DATA.nba} />
       </section>

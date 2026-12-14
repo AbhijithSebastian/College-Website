@@ -19,7 +19,14 @@ export default function IsoPage() {
         title="ISO 9001:2015 & ISO 14001:2015"
         subtitle="Certified Quality Management System (QMS) and Environmental Management System (EMS) with annual surveillance and renewal audits."
         breadcrumbs={[{ label: "Quality Assurance", href: "/iqac" }, { label: "ISO" }]}
-      />
+      >
+        <p className="text-[15px] sm:text-[16px] leading-[1.5] text-black/70 max-w-3xl">
+          SJCET Palai holds two ISO certifications: ISO 9001:2015 for quality
+          management and ISO 14001:2015 for environmental management. The
+          certificates and the surveillance audit reports for both systems are
+          below.
+        </p>
+      </PageHeader>
       <section className="max-w-[1024px] mx-auto px-5 sm:px-6 py-12 space-y-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="rounded-2xl bg-[#f5f5f7] border border-black/[0.06] p-6">

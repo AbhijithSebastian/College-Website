@@ -22,7 +22,13 @@ export default function LocationPage() {
           { label: "About", href: "/sjcet-overview" },
           { label: "Location & Layout" },
         ]}
-      />
+      >
+        <p className="text-[15px] sm:text-[16px] leading-[1.5] text-black/70 max-w-3xl">
+          The campus is at Choondacherry P.O, near Palai, in Kottayam district.
+          Use the map below for directions, and the layout plan to find a block
+          once you are inside the gate.
+        </p>
+      </PageHeader>
 
       <section className="max-w-[1024px] mx-auto px-5 sm:px-6 py-12 space-y-10">
         <div className="rounded-3xl overflow-hidden border border-black/[0.08] bg-[#f5f5f7]">

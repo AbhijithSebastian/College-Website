@@ -19,7 +19,14 @@ export default function KirfPage() {
         title="Kerala Institutional Ranking Framework (KIRF)"
         subtitle="Government of Kerala KIRF submissions and assessment disclosures."
         breadcrumbs={[{ label: "Quality Assurance", href: "/iqac" }, { label: "KIRF" }]}
-      />
+      >
+        <p className="text-[15px] sm:text-[16px] leading-[1.5] text-black/70 max-w-3xl">
+          The Kerala Institutional Ranking Framework (KIRF) is the State
+          Government&apos;s ranking system for higher education institutions, and
+          SJCET Palai submits its assessment data to it each year. The submitted
+          forms and the supporting data are listed below.
+        </p>
+      </PageHeader>
       <section className="max-w-[1024px] mx-auto px-5 sm:px-6 py-12">
         <DocCardsGrid docs={QA_DATA.kirf} />
       </section>

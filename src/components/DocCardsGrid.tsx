@@ -8,6 +8,21 @@ interface DocItem {
   title: string;
   url: string;
   tag?: string;
+  meta?: string;
+}
+
+function fileKind(url: string) {
+  const path = url.split("?")[0].split("#")[0].toLowerCase();
+  if (path.endsWith(".pdf")) return "PDF";
+  if (path.endsWith(".doc") || path.endsWith(".docx")) return "DOC";
+  if (
+    path.endsWith(".xls") ||
+    path.endsWith(".xlsx") ||
+    path.endsWith(".csv")
+  )
+    return "XLS";
+  if (/\.(jpe?g|png|gif|webp|avif|svg)$/.test(path)) return "IMG";
+  return "FILE";
 }
 
 export function DocCardsGrid({
@@ -31,20 +46,28 @@ export function DocCardsGrid({
       {docs.map((doc) => (
         <div
           key={`${doc.title}-${doc.url}`}
-          className="rounded-2xl bg-[#f5f5f7] border border-black/[0.06] p-4 flex items-center justify-between gap-3"
+          className="rounded-2xl bg-[#f5f5f7] border border-black/[0.06] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
         >
           <div className="min-w-0">
-            {doc.tag && (
-              <span className="inline-block text-[10px] font-semibold uppercase tracking-wider text-[#0066cc] mb-0.5">
-                {doc.tag}
+            <div className="flex items-center gap-2 mb-1">
+              <span className="inline-block shrink-0 rounded-md bg-white border border-black/[0.08] px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-black/60">
+                {fileKind(doc.url)}
               </span>
-            )}
+              {doc.tag && (
+                <span className="inline-block text-[10px] font-semibold uppercase tracking-wider text-[#0066cc]">
+                  {doc.tag}
+                </span>
+              )}
+            </div>
             <p className="text-[14px] font-medium text-[#1d1d1f] leading-snug">
               {doc.title}
             </p>
+            {doc.meta && (
+              <p className="text-[12px] text-black/50 mt-1">{doc.meta}</p>
+            )}
           </div>
 
-          <div className="flex items-center gap-1.5 shrink-0">
+          <div className="flex items-center gap-1.5 shrink-0 self-end sm:self-auto">
             <button
               type="button"
               onClick={() => openDocument({ title: doc.title, url: doc.url })}
